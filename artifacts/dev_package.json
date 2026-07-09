@@ -67,6 +67,12 @@
 	"ai_model": [],
 	"ai_prompt": [
 		{
+			"id": "ed187701-dfd3-4355-a091-9d4d60107283",
+			"agent": "e9872c92-f6f1-41e4-b054-d5d829b06bf6",
+			"guardrail": null,
+			"name": "ed187701-dfd3-4355-a091-9d4d60107283"
+		},
+		{
 			"id": "8c4eed8c-c82e-4200-b926-a000c462afda",
 			"agent": "9aa5de5e-d01d-4cb4-87e4-65ebdbe1c997",
 			"guardrail": null,

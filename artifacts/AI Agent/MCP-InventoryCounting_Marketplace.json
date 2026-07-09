@@ -30,13 +30,7 @@
 		"enableHybridTools": false,
 		"reasoning": false,
 		"dynamicToolSelection": false,
-		"selectedRemoteMCPTool": {
-			"MCP-InventoryCounting_Marketplace": [
-				"get_materials",
-				"get_material_stock",
-				"save_counting"
-			]
-		},
+		"selectedRemoteMCPTool": {},
 		"useMemory": false,
 		"compactionConfig": {
 			"enabled": false,
@@ -51,13 +45,13 @@
 		}
 	},
 	"name": "MCP-InventoryCounting_Marketplace",
-	"ver": "26.07.09.0917",
+	"ver": "26.07.09.1052",
 	"version": null,
 	"description": "MCP Enabled Agent from Marketplace",
 	"enableIntelligentApps": false,
 	"package": "7af98caa-7d7f-4a27-823c-85e5ac9c25eb",
 	"type": "standard",
-	"model": "5bd7a1a2-a2af-f011-8e61-000d3aba8c49",
+	"model": "01f0757d-9f29-4045-a152-c6ab1036b8c7",
 	"sapSystemId": null,
 	"cardUrl": null,
 	"cardFetchedAt": null,
@@ -66,9 +60,9 @@
 	"localMCPConnections": [],
 	"remoteMCPConnections": [
 		{
-			"id": "f9746182-e14c-4529-954a-406a76b9f1eb",
-			"name": "MCP-InventoryCounting",
-			"ver": "26.07.09.1017"
+			"id": "f536ae6c-de0a-4ace-b72a-1bf609eb0779",
+			"name": "MCP-InventoryCounting_Marketplace",
+			"ver": "26.07.09.1030"
 		}
 	],
 	"roles": [],
