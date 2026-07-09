@@ -1,0 +1,224 @@
+{
+	"id": "f9746182-e14c-4529-954a-406a76b9f1eb",
+	"createdAt": "2026-06-19T14:46:57.899Z",
+	"createdBy": "daniel.vieira@neptune-software.com",
+	"auth": [
+		{
+			"role": "DEF",
+			"apiAuth": "cd1489c2-12f9-45f9-8408-5513e322e81a",
+			"authName": "NAI_800_LEOHEN",
+			"authDesc": "",
+			"id": "6782c3c0-fb45-4cb0-e4bc-0cd027603a13"
+		}
+	],
+	"endpoints": [],
+	"mcpToolMetadata": [
+		{
+			"name": "get_materials",
+			"inputSchema": {
+				"type": "object",
+				"properties": {
+					"plant": {
+						"type": "string",
+						"maxLength": 4
+					},
+					"storage_location": {
+						"type": "string",
+						"maxLength": 4
+					},
+					"index_start": {
+						"type": "integer",
+						"description": "Index the first material row to be returned"
+					},
+					"index_end": {
+						"type": "integer",
+						"description": "Index the first material row to be returned"
+					}
+				},
+				"required": [
+					"index_start",
+					"index_end"
+				]
+			},
+			"outputSchema": {
+				"type": "object",
+				"properties": {
+					"materials": {
+						"type": "array",
+						"items": {
+							"type": "object",
+							"properties": {
+								"matnr": {
+									"type": "string",
+									"maxLength": 18
+								},
+								"maktx": {
+									"type": "string",
+									"maxLength": 40
+								},
+								"meins": {
+									"type": "string",
+									"maxLength": 3
+								},
+								"ean11": {
+									"type": "string",
+									"maxLength": 18
+								},
+								"matkl": {
+									"type": "string",
+									"maxLength": 9
+								},
+								"labst": {
+									"type": "number"
+								},
+								"menge": {
+									"type": "number"
+								},
+								"filter": {
+									"type": "string"
+								}
+							}
+						}
+					}
+				},
+				"required": [
+					"materials"
+				]
+			}
+		},
+		{
+			"name": "get_material_stock",
+			"inputSchema": {
+				"type": "object",
+				"properties": {
+					"material_number": {
+						"type": "string",
+						"description": [
+							"==OBJECT STRING==",
+							"Sometimes must be padded from left with \"0\" so that the length is 18.",
+							"If there are non-numeric characters (including characters like \"-\") , the value must never be padded."
+						],
+						"maxLength": 18
+					}
+				},
+				"required": [
+					"material_number"
+				]
+			},
+			"outputSchema": {
+				"type": "object",
+				"properties": {
+					"material_stock": {
+						"type": "array",
+						"items": {
+							"type": "object",
+							"properties": {
+								"werks": {
+									"type": "string",
+									"maxLength": 4
+								},
+								"lgort": {
+									"type": "string",
+									"maxLength": 4
+								},
+								"werks_t": {
+									"type": "string"
+								},
+								"lgort_t": {
+									"type": "string"
+								},
+								"labst": {
+									"type": "number"
+								},
+								"meins": {
+									"type": "string",
+									"maxLength": 3
+								}
+							}
+						}
+					}
+				},
+				"required": [
+					"material_stock"
+				]
+			}
+		},
+		{
+			"name": "save_counting",
+			"description": "The inventory counting was successful only if the received inventory_counting_status is \"Inventory counting has finished successfully. Inventory document: ...\". If it is empty or equal to \"Error during the inventory count\" - there has been an error.",
+			"inputSchema": {
+				"type": "object",
+				"properties": {
+					"plant": {
+						"type": "string",
+						"maxLength": 4
+					},
+					"storage_location": {
+						"type": "string",
+						"maxLength": 4
+					},
+					"counted_materials": {
+						"type": "array",
+						"items": {
+							"type": "object",
+							"properties": {
+								"matnr": {
+									"type": "string",
+									"maxLength": 18
+								},
+								"maktx": {
+									"type": "string",
+									"maxLength": 40
+								},
+								"meins": {
+									"type": "string",
+									"description": "Necessary to specify for saving the counting.",
+									"maxLength": 3
+								},
+								"ean11": {
+									"type": "string",
+									"maxLength": 18
+								},
+								"matkl": {
+									"type": "string",
+									"maxLength": 9
+								},
+								"labst": {
+									"type": "number"
+								},
+								"menge": {
+									"type": "number",
+									"description": "Counted quantity"
+								},
+								"filter": {
+									"type": "string"
+								}
+							}
+						}
+					}
+				},
+				"required": [
+					"counted_materials"
+				]
+			}
+		}
+	],
+	"sapEngineConfig": null,
+	"url": "https://template.neptune-software.com/sap/bc/http/neptune/dxp/mcp/MCP-InventoryCounting",
+	"name": "MCP-InventoryCounting_Marketplace",
+	"ver": "26.06.19.1447",
+	"description": null,
+	"role": null,
+	"username": null,
+	"password": "",
+	"type": "MCP",
+	"sapClient": null,
+	"useClientDeploy": false,
+	"token": "",
+	"monitoringName": null,
+	"monitoringEnabled": false,
+	"tlsAllowUntrusted": false,
+	"preRequestHookId": null,
+	"package": "7af98caa-7d7f-4a27-823c-85e5ac9c25eb",
+	"mcpProtocol": "HTTP"
+}

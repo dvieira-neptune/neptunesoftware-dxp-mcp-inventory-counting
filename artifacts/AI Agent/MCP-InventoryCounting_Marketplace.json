@@ -1,0 +1,87 @@
+{
+	"id": "9aa5de5e-d01d-4cb4-87e4-65ebdbe1c997",
+	"createdAt": "2026-06-19T14:48:31.561Z",
+	"createdBy": "daniel.vieira@neptune-software.com",
+	"cachedCard": null,
+	"supportedTransports": null,
+	"config": {
+		"vectorConfig": {
+			"k": 1,
+			"threshold": 0.8
+		},
+		"modelConfig": {
+			"lastMessages": 3,
+			"response_format": "text",
+			"temperature": 1,
+			"schema": {}
+		},
+		"provider": {
+			"organization": null,
+			"url": null
+		},
+		"onlyMetadata": false,
+		"preScript": null,
+		"maxSteps": 5,
+		"skills": [],
+		"exposeToolsAsSkills": false,
+		"exposeCard": false,
+		"publicCard": false,
+		"continueTasksAfterDisconnect": false,
+		"enableHybridTools": false,
+		"reasoning": false,
+		"dynamicToolSelection": false,
+		"selectedRemoteMCPTool": {
+			"MCP-InventoryCounting_Marketplace": [
+				"get_materials",
+				"get_material_stock",
+				"save_counting"
+			]
+		},
+		"useMemory": false,
+		"compactionConfig": {
+			"enabled": false,
+			"contextWindowTokens": 10000,
+			"thresholdPercentage": 50,
+			"modelId": null
+		},
+		"sap": {
+			"smallModel": null,
+			"validateRequests": false,
+			"auth": []
+		}
+	},
+	"name": "MCP-InventoryCounting_Marketplace",
+	"ver": "26.07.09.0917",
+	"version": null,
+	"description": "MCP Enabled Agent from Marketplace",
+	"enableIntelligentApps": false,
+	"package": "7af98caa-7d7f-4a27-823c-85e5ac9c25eb",
+	"type": "standard",
+	"model": "5bd7a1a2-a2af-f011-8e61-000d3aba8c49",
+	"sapSystemId": null,
+	"cardUrl": null,
+	"cardFetchedAt": null,
+	"cardSignatureVerified": null,
+	"outboundApiAuthId": null,
+	"localMCPConnections": [],
+	"remoteMCPConnections": [
+		{
+			"id": "f9746182-e14c-4529-954a-406a76b9f1eb",
+			"name": "MCP-InventoryCounting_Marketplace",
+			"ver": "26.06.19.1447"
+		}
+	],
+	"roles": [],
+	"tools": [],
+	"tableSources": [],
+	"peersMap": [],
+	"outputGuardrailsMap": [],
+	"inputGuardrailsMap": [],
+	"prompts": [
+		{
+			"id": "8c4eed8c-c82e-4200-b926-a000c462afda",
+			"name": "8c4eed8c-c82e-4200-b926-a000c462afda",
+			"ver": "26.06.19.1449"
+		}
+	]
+}

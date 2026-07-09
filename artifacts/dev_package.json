@@ -1,0 +1,83 @@
+{
+	"id": "7af98caa-7d7f-4a27-823c-85e5ac9c25eb",
+	"createdAt": "2026-06-19T14:09:21.282Z",
+	"createdBy": "daniel.vieira@neptune-software.com",
+	"git": {
+		"remote": "https://github.com/dvieira-neptune/neptunesoftware-dxp-mcp-inventory-counting",
+		"branch": "master"
+	},
+	"name": "neptunesoftware-dxp-mcp-inventory-counting",
+	"description": "Neptune DXP MCP Inventory Counting Marketplace",
+	"ver": "26.07.09.0917",
+	"enableCICD": true,
+	"internalReadOnly": false,
+	"oeVersion": null,
+	"excludeTemplateFiles": false,
+	"roles": [],
+	"apps": [],
+	"api": [],
+	"odataSource": [],
+	"odataMock": [],
+	"dictionary": [],
+	"jsclass": [],
+	"jsscript_group": [],
+	"theme": [],
+	"theme_generator": [],
+	"pdf": [],
+	"rulesengine": [],
+	"reports": [],
+	"api_authentication": [],
+	"api_group": [],
+	"tile": [],
+	"tile_layout": [],
+	"category": [],
+	"tilegroup_layout": [],
+	"launchpad": [],
+	"launchpad_layout": [],
+	"certificates": [],
+	"role": [],
+	"systems": [
+		{
+			"id": "f9746182-e14c-4529-954a-406a76b9f1eb",
+			"name": "MCP-InventoryCounting_Marketplace",
+			"description": null
+		}
+	],
+	"doc": [],
+	"wf_notifications": [],
+	"department": [],
+	"script_scheduler": [],
+	"wf_definition": [],
+	"connector": [],
+	"i18n": [],
+	"events": [],
+	"code_snippets": [],
+	"wf_determination": [],
+	"wf_taskaction": [],
+	"theme_ui5": [],
+	"webapp": [],
+	"ui5_control": [],
+	"ai_agent": [
+		{
+			"id": "9aa5de5e-d01d-4cb4-87e4-65ebdbe1c997",
+			"name": "MCP-InventoryCounting_Marketplace",
+			"description": "MCP Enabled Agent from Marketplace"
+		}
+	],
+	"ai_model": [],
+	"ai_prompt": [
+		{
+			"id": "8c4eed8c-c82e-4200-b926-a000c462afda",
+			"agent": "9aa5de5e-d01d-4cb4-87e4-65ebdbe1c997",
+			"guardrail": null,
+			"name": "8c4eed8c-c82e-4200-b926-a000c462afda"
+		}
+	],
+	"ai_tool": [],
+	"ai_guardrail": [],
+	"path_rewrite": [],
+	"font": [],
+	"vault": [],
+	"workflow": [],
+	"workflow_logs": []
+}
