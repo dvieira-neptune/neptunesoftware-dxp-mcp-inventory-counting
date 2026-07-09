@@ -91,8 +91,8 @@ To complete the setup successfully, follow each step in order. During this proce
 
 ### Step 1. Import the included transport file to your SAP system
 
-Begin by dowloading the included transport file "_**transport_K_R_996120.zip**_" located at the root of the repository.
-In this .zip file, you'll find a "K996120.NAI" and a "R996120.NAI" file to be imported to your SAP system.
+Begin by dowloading the included transport file "_**transport_K_R_996129.zip**_" located at the root of the repository.
+In this .zip file, you'll find a "K996129.NAI" and a "R996129.NAI" file to be imported to your SAP system.
 These will contain the custom ABAP Data Provider Class _(TCode SE24)_ and an MCP server connection _(will be visible in the Hub MCP Designer in your Neptune DXP Open Edition instance)_
 
 ### Step 2. Access the Hub MCP Designer in your Neptune DXP Open Edition instance
