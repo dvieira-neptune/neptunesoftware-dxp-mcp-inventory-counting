@@ -67,8 +67,8 @@
 	"remoteMCPConnections": [
 		{
 			"id": "f9746182-e14c-4529-954a-406a76b9f1eb",
-			"name": "MCP-InventoryCounting_Marketplace",
-			"ver": "26.06.19.1447"
+			"name": "MCP-InventoryCounting",
+			"ver": "26.07.09.1017"
 		}
 	],
 	"roles": [],
